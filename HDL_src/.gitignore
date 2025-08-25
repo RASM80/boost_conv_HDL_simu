@@ -1,0 +1,46 @@
+# Vivado Generated Files & Directories
+#--------------------------------------------------------------------
+
+# Logs and Journals
+*.log
+*.jou
+
+# Project state and database files
+*.str
+*.wdb
+*.wcfg
+*.xpr.pb
+
+# Output products (bitstreams, hardware definitions)
+*.bit
+*.bin
+*.ltx
+*.prm
+*.sysdef
+*.hwh
+*.xsa
+*.hdf
+
+# Generated directories
+# These contain the results of synthesis, implementation, and simulation
+*.cache/
+*.gen/
+*.runs/
+*.ip_user_files/
+
+# Vitis / SDK specific files
+.metadata/
+*.sdk/
+sdk_workspace/
+webtalk/
+.Xil/
+
+# Ignore user-specific files
+*.vdi
+
+# Ignore specific files within source directories that are auto-generated
+*.srcs/sources_1/bd/*/hw_handoff/
+*.srcs/sources_1/bd/*/ipshared/
+*.srcs/sources_1/bd/*/sim/
+*.srcs/sources_1/bd/*/synth/
+*.srcs/sources_1/bd/*/ui/
